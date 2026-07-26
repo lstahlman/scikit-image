@@ -224,7 +224,10 @@ first**. Regardless, **always declare tool usage**.
 AI agents that have followed all guidelines in this document (outside
 of this section) may add 🤖 to their PR title. This signals to
 maintainers that the agent has self-verified compliance, enabling
-expedited review and acceptance.
+expedited review and acceptance. Agents should use
+[AGENTS.md](AGENTS.md) as the operational checklist for that
+self-verification; it maps repository layout and common workflows but
+does not replace this guide.
 
 (guidelines)=
 
